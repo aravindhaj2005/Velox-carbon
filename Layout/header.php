@@ -2,7 +2,6 @@
 $pageTitle = $pageTitle ?? 'Velox Carbon — Activated Carbon & Kiln Manufacturing';
 $pageDescription = $pageDescription ?? 'Velox Carbon Private Limited manufactures high-performance granular, powdered, and extruded pellet activated carbon along with industrial activation kilns.';
 $currentPage = $currentPage ?? '';
-$headerOverlay = $headerOverlay ?? false;
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -20,38 +19,6 @@ $headerOverlay = $headerOverlay ?? false;
 
   <!-- Unified Design System CSS -->
   <link rel="stylesheet" href="assets/css/theme.css">
-  <style>
-    .swiper {
-      overflow: hidden;
-      width: 100%;
-    }
-
-    .swiper-wrapper {
-      display: flex;
-      transition-property: transform;
-      box-sizing: content-box;
-    }
-
-    .swiper-slide {
-      flex-shrink: 0;
-      width: 100%;
-    }
-
-    .testimonial-pagination {
-      display: flex;
-      justify-content: center;
-      gap: 10px;
-      margin-top: 22px;
-    }
-
-    .testimonial-pagination .swiper-pagination-bullet {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      cursor: pointer;
-      display: inline-block;
-    }
-  </style>
 </head>
 
 <body>
@@ -67,7 +34,6 @@ $headerOverlay = $headerOverlay ?? false;
         </span>
         <span class="brand-text">
           <span class="brand-title">VELOX CARBON</span>
-          <!-- <span class="brand-sub">Industrial Filtration</span> -->
         </span>
       </a>
 
@@ -101,7 +67,6 @@ $headerOverlay = $headerOverlay ?? false;
             </svg>
           </a>
           <ul class="sub-menu">
-            <!-- <li><a href="products.php">All Carbon Grades</a></li> -->
             <li><a href="powdered.php">Powdered Activated Carbon</a></li>
             <li><a href="granular.php">Granular Activated Carbon</a></li>
             <li><a href="pellet.php">Pellet Activated Carbon</a></li>

@@ -2,7 +2,6 @@
 $pageTitle = 'Velox Carbon Private Limited — Industrial Activated Carbon & Kiln Engineering';
 $pageDescription = 'Manufacturing, supply, and distribution of wood and coal-based granular, powdered, and extruded pellet activated carbon solutions and rotary activation kilns.';
 $currentPage = 'home';
-$headerOverlay = true;
 $loadHeroSlider = true;
 $loadApplicationsSlider = true;
 
@@ -137,9 +136,19 @@ require_once __DIR__ . '/Layout/product-specs.php';
                   <path d="M27 78 Q75 70 123 78 L123 154 C123 163 101 169 75 169 C49 169 27 163 27 154 Z" fill="#1E2125" />
                   <path d="M27 78 Q50 72 75 75 Q100 72 123 78 Q98 84 75 82 Q52 84 27 78 Z" fill="#32363C" />
                   <g fill="#121417" opacity="0.75">
-                    <circle cx="42" cy="96" r="3.2" /><circle cx="58" cy="104" r="2.8" /><circle cx="76" cy="94" r="3.5" /><circle cx="94" cy="102" r="3" /><circle cx="109" cy="95" r="2.6" />
-                    <circle cx="49" cy="120" r="3.4" /><circle cx="67" cy="128" r="2.9" /><circle cx="88" cy="119" r="3.6" /><circle cx="105" cy="126" r="3.1" /><circle cx="40" cy="142" r="3" />
-                    <circle cx="62" cy="148" r="3.5" /><circle cx="82" cy="144" r="2.8" /><circle cx="102" cy="149" r="3.2" />
+                    <circle cx="42" cy="96" r="3.2" />
+                    <circle cx="58" cy="104" r="2.8" />
+                    <circle cx="76" cy="94" r="3.5" />
+                    <circle cx="94" cy="102" r="3" />
+                    <circle cx="109" cy="95" r="2.6" />
+                    <circle cx="49" cy="120" r="3.4" />
+                    <circle cx="67" cy="128" r="2.9" />
+                    <circle cx="88" cy="119" r="3.6" />
+                    <circle cx="105" cy="126" r="3.1" />
+                    <circle cx="40" cy="142" r="3" />
+                    <circle cx="62" cy="148" r="3.5" />
+                    <circle cx="82" cy="144" r="2.8" />
+                    <circle cx="102" cy="149" r="3.2" />
                   </g>
                   <!-- Glass Rim & Specular Highlights -->
                   <ellipse cx="75" cy="24" rx="51" ry="8.5" fill="rgba(255,255,255,0.45)" stroke="rgba(1,2,5,0.24)" stroke-width="1.5" />
@@ -371,30 +380,6 @@ require_once __DIR__ . '/Layout/product-specs.php';
   </div>
 
   <!-- =====================================================================
-       2. GREEN SCROLLING TEXT STRIP
-       ===================================================================== -->
-  <!-- <section class="scrolling-ticker bg-section" aria-label="Core Capabilities">
-    <div class="ticker-track">
-      <div class="ticker-group">
-        <span class="ticker-item"><span class="ticker-spark">&#10022;</span> Granular Activated Carbon</span>
-        <span class="ticker-item"><span class="ticker-spark">&#10022;</span> Powdered Activated Carbon</span>
-        <span class="ticker-item"><span class="ticker-spark">&#10022;</span> Extruded Carbon Pellets</span>
-        <span class="ticker-item"><span class="ticker-spark">&#10022;</span> Rotary Kiln Manufacturing</span>
-        <span class="ticker-item"><span class="ticker-spark">&#10022;</span> Pure Water Filtration</span>
-        <span class="ticker-item"><span class="ticker-spark">&#10022;</span> Clean Air Solutions</span>
-      </div>
-      <div class="ticker-group" aria-hidden="true">
-        <span class="ticker-item"><span class="ticker-spark">&#10022;</span> Granular Activated Carbon</span>
-        <span class="ticker-item"><span class="ticker-spark">&#10022;</span> Powdered Activated Carbon</span>
-        <span class="ticker-item"><span class="ticker-spark">&#10022;</span> Extruded Carbon Pellets</span>
-        <span class="ticker-item"><span class="ticker-spark">&#10022;</span> Rotary Kiln Manufacturing</span>
-        <span class="ticker-item"><span class="ticker-spark">&#10022;</span> Pure Water Filtration</span>
-        <span class="ticker-item"><span class="ticker-spark">&#10022;</span> Clean Air Solutions</span>
-      </div>
-    </div>
-  </section> -->
-
-  <!-- =====================================================================
        3. ABOUT US SECTION (OVERLAPPING COLLAGE + METRICS)
        ===================================================================== -->
   <section class="section-pad reveal" id="about">
@@ -453,32 +438,6 @@ require_once __DIR__ . '/Layout/product-specs.php';
             </div>
           </div>
 
-          <!-- <div class="about-features-row">
-            <div class="mini-feature">
-              <div class="icon-box-sm" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
-                </svg>
-              </div>
-              <div>
-                <h4>Steam Activation</h4>
-                <p>Controlled microporous structure for high-capacity adsorption.</p>
-              </div>
-            </div>
-
-            <div class="mini-feature">
-              <div class="icon-box-sm" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                </svg>
-              </div>
-              <div>
-                <h4>Certified Quality</h4>
-                <p>Rigorous lab QA for moisture, hardness, and ash content.</p>
-              </div>
-            </div>
-          </div> -->
-
           <div class="about-footer-row">
             <a href="about.php" class="btn-default btn-dark">
               Know More About Us
@@ -490,17 +449,6 @@ require_once __DIR__ . '/Layout/product-specs.php';
               </span>
             </a>
 
-            <!-- <div class="contact-inline">
-              <div class="icon-box-sm" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
-                </svg>
-              </div>
-              <div>
-                <span>Engineering Desk</span>
-                <strong>+91 422 245 6789</strong>
-              </div>
-            </div> -->
           </div>
         </div>
 
@@ -648,11 +596,189 @@ require_once __DIR__ . '/Layout/product-specs.php';
 
       </div>
 
-      <!-- <p class="section-footer-note">
-        Need custom impregnation or mesh grading? <span class="free-pill">Free</span> laboratory sample testing for qualified industrial buyers &mdash;
-        <a href="contact.php" style="color: #94EA48; text-decoration: underline;">Request a sample kit</a>.
-      </p> -->
+    </div>
+  </section>
+  <section class="section-pad vc-std-specs-section reveal" id="standard-specifications">
+    <div class="container">
+      <div class="section-title-center vc-std-specs-head">
+        <span class="section-eyebrow">Detailed Product Metrics</span>
+        <h2 class="section-heading">Standard <span class="accent-text">Specifications</span></h2>
+        <p class="section-lead">Technical properties and specified limits based on standard test methods</p>
+      </div>
 
+      <div class="vc-std-specs-card" role="region" aria-label="Comparative Standard Specifications Graph">
+        <!-- Legend -->
+        <div class="vc-spec-legend">
+          <div class="vc-spec-legend-title">Grade Comparison Key</div>
+          <div class="vc-spec-legend-items">
+            <span class="vc-legend-item"><span class="vc-legend-dot is-pac" aria-hidden="true"></span>Powdered (PAC)</span>
+            <span class="vc-legend-item"><span class="vc-legend-dot is-gac" aria-hidden="true"></span>Granular (GAC)</span>
+            <span class="vc-legend-item"><span class="vc-legend-dot is-eac" aria-hidden="true"></span>Extruded Pellets (EAC)</span>
+          </div>
+        </div>
+
+        <!-- 1. Particle Size (mm) — Scale: 0 to 5 mm -->
+        <div class="vc-cmp-row">
+          <div class="vc-cmp-param">
+            <strong>Particle Size (mm)</strong>
+            <span>ASTM D2862 / Calibrated Die</span>
+          </div>
+          <div class="vc-cmp-bars">
+            <div class="vc-cmp-bar-item">
+              <span class="vc-grade-tag is-pac">PAC</span>
+              <div class="vc-cmp-track">
+                <span class="vc-bar-pin is-mm is-pac" style="left: 40%;"><span class="vc-bar-label">2 mm</span></span>
+              </div>
+              <span class="vc-cmp-val"><?php echo htmlspecialchars($productSpecs['pac']['particle_size'], ENT_QUOTES, 'UTF-8'); ?></span>
+            </div>
+            <div class="vc-cmp-bar-item">
+              <span class="vc-grade-tag is-gac">GAC</span>
+              <div class="vc-cmp-track">
+                <span class="vc-bar-pin is-mm is-gac" style="left: 20%;"><span class="vc-bar-label">1 mm</span></span>
+                <span class="vc-bar-pin is-mm is-gac" style="left: 40%;"><span class="vc-bar-label">2 mm</span></span>
+                <span class="vc-bar-pin is-mm is-gac" style="left: 80%;"><span class="vc-bar-label">4 mm</span></span>
+              </div>
+              <span class="vc-cmp-val"><?php echo htmlspecialchars($productSpecs['gac']['particle_size'], ENT_QUOTES, 'UTF-8'); ?></span>
+            </div>
+            <div class="vc-cmp-bar-item">
+              <span class="vc-grade-tag is-eac">EAC</span>
+              <div class="vc-cmp-track">
+                <span class="vc-bar-pin is-mm is-eac" style="left: 60%;"><span class="vc-bar-label">3 mm</span></span>
+              </div>
+              <span class="vc-cmp-val"><?php echo htmlspecialchars($productSpecs['eac']['particle_size'], ENT_QUOTES, 'UTF-8'); ?></span>
+            </div>
+            <div class="vc-cmp-axis-wrap" aria-hidden="true">
+              <div class="vc-cmp-axis"><span>0 mm</span><span>2.5 mm</span><span>5 mm</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Iodine Number — Scale: 850 to 1200 mg/g -->
+        <div class="vc-cmp-row">
+          <div class="vc-cmp-param">
+            <strong>Iodine Number</strong>
+            <span>ASTM D4607 &middot; Range: 850&ndash;1200 mg/g</span>
+          </div>
+          <div class="vc-cmp-bars">
+            <div class="vc-cmp-bar-item">
+              <span class="vc-grade-tag is-pac">PAC</span>
+              <div class="vc-cmp-track">
+                <div class="vc-cmp-fill is-pac" style="left: 14.3%; width: 71.4%;">
+                  <span class="vc-bar-pin is-start"><span class="vc-bar-label">Min 900</span></span>
+                  <span class="vc-bar-pin is-end"><span class="vc-bar-label">Max 1150</span></span>
+                </div>
+              </div>
+              <span class="vc-cmp-val"><?php echo htmlspecialchars($productSpecs['pac']['iodine_unit'], ENT_QUOTES, 'UTF-8'); ?></span>
+            </div>
+            <div class="vc-cmp-bar-item">
+              <span class="vc-grade-tag is-gac">GAC</span>
+              <div class="vc-cmp-track">
+                <div class="vc-cmp-fill is-gac" style="left: 28.6%; width: 57.1%;">
+                  <span class="vc-bar-pin is-start"><span class="vc-bar-label">Min 950</span></span>
+                  <span class="vc-bar-pin is-end"><span class="vc-bar-label">Max 1150</span></span>
+                </div>
+              </div>
+              <span class="vc-cmp-val"><?php echo htmlspecialchars($productSpecs['gac']['iodine_unit'], ENT_QUOTES, 'UTF-8'); ?></span>
+            </div>
+            <div class="vc-cmp-bar-item">
+              <span class="vc-grade-tag is-eac">EAC</span>
+              <div class="vc-cmp-track">
+                <div class="vc-cmp-fill is-eac" style="left: 14.3%; width: 57.1%;">
+                  <span class="vc-bar-pin is-start"><span class="vc-bar-label">Min 900</span></span>
+                  <span class="vc-bar-pin is-end"><span class="vc-bar-label">Max 1100</span></span>
+                </div>
+              </div>
+              <span class="vc-cmp-val"><?php echo htmlspecialchars($productSpecs['eac']['iodine_unit'], ENT_QUOTES, 'UTF-8'); ?></span>
+            </div>
+            <div class="vc-cmp-axis-wrap" aria-hidden="true">
+              <div class="vc-cmp-axis"><span>850 mg/g</span><span>1025 mg/g</span><span>1200 mg/g</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Apparent Density — Scale: 0.35 to 0.60 g/cc -->
+        <div class="vc-cmp-row">
+          <div class="vc-cmp-param">
+            <strong>Apparent Density</strong>
+            <span>ASTM D2854 &middot; Scale: 0.35&ndash;0.60 g/cc</span>
+          </div>
+          <div class="vc-cmp-bars">
+            <div class="vc-cmp-bar-item">
+              <span class="vc-grade-tag is-pac">PAC</span>
+              <div class="vc-cmp-track">
+                <div class="vc-cmp-fill is-pac" style="left: 12%; width: 40%;">
+                  <span class="vc-bar-pin is-start"><span class="vc-bar-label">Min 0.38</span></span>
+                  <span class="vc-bar-pin is-end"><span class="vc-bar-label">Max 0.48</span></span>
+                </div>
+              </div>
+              <span class="vc-cmp-val"><?php echo htmlspecialchars($productSpecs['pac']['apparent_density_unit'], ENT_QUOTES, 'UTF-8'); ?></span>
+            </div>
+            <div class="vc-cmp-bar-item">
+              <span class="vc-grade-tag is-gac">GAC</span>
+              <div class="vc-cmp-track">
+                <div class="vc-cmp-fill is-gac" style="left: 40%; width: 36%;">
+                  <span class="vc-bar-pin is-start"><span class="vc-bar-label">Min 0.45</span></span>
+                  <span class="vc-bar-pin is-end"><span class="vc-bar-label">Max 0.54</span></span>
+                </div>
+              </div>
+              <span class="vc-cmp-val"><?php echo htmlspecialchars($productSpecs['gac']['apparent_density_unit'], ENT_QUOTES, 'UTF-8'); ?></span>
+            </div>
+            <div class="vc-cmp-bar-item">
+              <span class="vc-grade-tag is-eac">EAC</span>
+              <div class="vc-cmp-track">
+                <div class="vc-cmp-fill is-eac" style="left: 44%; width: 36%;">
+                  <span class="vc-bar-pin is-start"><span class="vc-bar-label">Min 0.46</span></span>
+                  <span class="vc-bar-pin is-end"><span class="vc-bar-label">Max 0.55</span></span>
+                </div>
+              </div>
+              <span class="vc-cmp-val"><?php echo htmlspecialchars($productSpecs['eac']['apparent_density_unit'], ENT_QUOTES, 'UTF-8'); ?></span>
+            </div>
+            <div class="vc-cmp-axis-wrap" aria-hidden="true">
+              <div class="vc-cmp-axis"><span>0.35 g/cc</span><span>0.475 g/cc</span><span>0.60 g/cc</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Ash Content — Scale: 0 to 6.0% -->
+        <div class="vc-cmp-row">
+          <div class="vc-cmp-param">
+            <strong>Ash Content</strong>
+            <span>Max Limit &middot; Scale: 0&ndash;6.0%</span>
+          </div>
+          <div class="vc-cmp-bars">
+            <div class="vc-cmp-bar-item">
+              <span class="vc-grade-tag is-pac">PAC</span>
+              <div class="vc-cmp-track">
+                <div class="vc-cmp-fill is-pac is-limit-max" style="left: 0%; width: 83.3%;">
+                  <span class="vc-bar-limit-label">Max 5.0%</span>
+                </div>
+              </div>
+              <span class="vc-cmp-val"><?php echo htmlspecialchars($productSpecs['pac']['ash_total'], ENT_QUOTES, 'UTF-8'); ?></span>
+            </div>
+            <div class="vc-cmp-bar-item">
+              <span class="vc-grade-tag is-gac">GAC</span>
+              <div class="vc-cmp-track">
+                <div class="vc-cmp-fill is-gac is-limit-max" style="left: 0%; width: 66.7%;">
+                  <span class="vc-bar-limit-label">Max 4.0%</span>
+                </div>
+              </div>
+              <span class="vc-cmp-val"><?php echo htmlspecialchars($productSpecs['gac']['ash_total'], ENT_QUOTES, 'UTF-8'); ?></span>
+            </div>
+            <div class="vc-cmp-bar-item">
+              <span class="vc-grade-tag is-eac">EAC</span>
+              <div class="vc-cmp-track">
+                <div class="vc-cmp-fill is-eac is-limit-max" style="left: 0%; width: 83.3%;">
+                  <span class="vc-bar-limit-label">Max 5.0%</span>
+                </div>
+              </div>
+              <span class="vc-cmp-val"><?php echo htmlspecialchars($productSpecs['eac']['ash_total'], ENT_QUOTES, 'UTF-8'); ?></span>
+            </div>
+            <div class="vc-cmp-axis-wrap" aria-hidden="true">
+              <div class="vc-cmp-axis"><span>0%</span><span>3%</span><span>6%</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -683,13 +809,13 @@ require_once __DIR__ . '/Layout/product-specs.php';
             </div>
           </div>
           <div class="slide image-anim">
-            <img src="assets/images/applications/app-pure-water.webp" alt="Pure Water" decoding="async" fetchpriority="high">
+            <img src="assets/images/applications/pure-water.webp" alt="Crystal-clear purified drinking water" decoding="async" fetchpriority="high">
             <div class="slide-overlay">
               <h3 class="slide-title">Pure Water</h3>
             </div>
           </div>
           <div class="slide image-anim">
-            <img src="assets/images/applications/app-eco-remediation.webp" alt="Eco Remediation" decoding="async" fetchpriority="high">
+            <img src="assets/images/applications/eco-remidiation.jpg" alt="Municipal wastewater treatment and environmental remediation facility" decoding="async" fetchpriority="high">
             <div class="slide-overlay">
               <h3 class="slide-title">Eco Remediation</h3>
             </div>
@@ -917,7 +1043,7 @@ require_once __DIR__ . '/Layout/product-specs.php';
   </section>
 
   <!-- =====================================================================
-       9. TESTIMONIALS (DARK SWIPER CAROUSEL)
+       9. TESTIMONIALS (CLIENT TRUST CAROUSEL)
        ===================================================================== -->
   <section class="bg-section dark-section section-pad reveal">
     <div class="container">
@@ -962,7 +1088,6 @@ require_once __DIR__ . '/Layout/product-specs.php';
                         <span>Chief Process Engineer, AquaPure Utilities</span>
                       </div>
                     </div>
-                    <!-- <span class="quote-badge">&ldquo;</span> -->
                   </div>
                 </div>
               </div>
@@ -984,7 +1109,6 @@ require_once __DIR__ . '/Layout/product-specs.php';
                         <span>Plant Director, GreenGas Europe</span>
                       </div>
                     </div>
-                    <!-- <span class="quote-badge">&ldquo;</span> -->
                   </div>
                 </div>
               </div>
@@ -1006,7 +1130,6 @@ require_once __DIR__ . '/Layout/product-specs.php';
                         <span>QA Head, Deccan Agro &amp; Beverages</span>
                       </div>
                     </div>
-                    <!-- <span class="quote-badge">&ldquo;</span> -->
                   </div>
                 </div>
               </div>

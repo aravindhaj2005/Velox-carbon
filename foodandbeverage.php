@@ -8,7 +8,7 @@ require_once __DIR__ . '/Layout/header.php';
 <main>
   <div class="hero-wrapper">
     <section class="page-hero bg-section dark-section">
-      <div class="page-hero-bg" style="background-image: url('assets/images/applications/foodandbeverages.jpeg');"></div>
+      <div class="page-hero-bg" style="background-image: url('assets/images/applications/foodandbeverages.webp');"></div>
       <div class="container page-hero-inner">
         <div class="breadcrumb"><a href="index.php">Home</a> <span>/</span> <a href="index.php#applications">Applications</a> <span>/</span> <span>Food &amp; Beverage</span></div>
         <h1 class="section-heading" style="color: #fff;">Food &amp; Beverage <span class="accent-text">Decolorization</span></h1>

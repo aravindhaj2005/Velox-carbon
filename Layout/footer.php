@@ -13,14 +13,8 @@
               </span>
               <span class="vc-footer-brand-text">
                 <span class="vc-footer-brand-name">VELOX CARBON</span>
-                <!-- <span class="vc-footer-brand-sub">PRIVATE LIMITED</span> -->
               </span>
             </a>
-
-            <!-- <a href="contact.php" class="vc-partner-pill">
-              <span class="vc-partner-dot" aria-hidden="true"></span>
-              <span>Partner With Us</span>
-            </a> -->
           </div>
 
           <p class="vc-footer-desc">
@@ -93,8 +87,18 @@
 
           <div class="vc-contact-group">
             <span class="vc-contact-label">Email Us</span>
-            <a href="mailto:info@veloxcarbon.com" class="vc-contact-value">info@veloxcarbon.com</a>
-            <a href="mailto:info@gobartesco.bio" class="vc-contact-value">info@gobartesco.bio</a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=info@veloxcarbon.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="vc-contact-value">
+              info@veloxcarbon.com
+            </a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=info@gobartesco.bio"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="vc-contact-value">
+              info@gobartesco.bio
+            </a>
           </div>
         </div>
 
@@ -132,22 +136,19 @@
 
       </div>
 
-      <!-- Bottom Divider with Yellow Dot -->
-      <div class="vc-footer-divider-wrap">
-        <!-- <span class="vc-footer-divider-dot" aria-hidden="true"></span> -->
-      </div>
+      <!-- Bottom Divider -->
+      <div class="vc-footer-divider-wrap"></div>
 
       <!-- Centered Copyright & Attribution -->
       <div class="vc-footer-bottom">
         <p>Copyright &copy; 2026 Velox Carbon Private Limited.</p>
-        <p> All Rights Reserved | Designed by <strong>RK Creators</strong></p>
+        <p>All Rights Reserved | Designed by <strong>RK Creators</strong></p>
       </div>
 
     </div>
   </footer>
 
   <!-- Scripts -->
-  <script src="assets/js/swiper-bundle.min.js"></script>
   <script src="assets/js/main.js"></script>
   <?php if (!empty($loadHeroSlider)): ?>
     <script src="assets/js/slider.js"></script>
@@ -156,6 +157,6 @@
     <script src="assets/js/applications-slider.js?v=3"></script>
   <?php endif; ?>
 
-  </body>
+</body>
 
-  </html>
+</html>

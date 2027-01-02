@@ -49,13 +49,13 @@ require_once __DIR__ . '/Layout/product-specs.php';
   <section class="bg-section section-pad reveal">
     <div class="container">
       <?php
-        $pacChartRows = [
-          ['Particle Size (mm)', $productSpecs['pac']['particle_size'], 'ASTM D2862'],
-          ['Iodine Number', $productSpecs['pac']['iodine_unit'], 'ASTM D4607'],
-          ['Methylene Blue Value', $productSpecs['pac']['methylene_blue'], 'JIS K1474'],
-          ['Moisture (as packed)', $productSpecs['pac']['moisture'], 'ASTM D2867'],
-          ['Water-Soluble Ash', $productSpecs['pac']['ash_soluble'], 'ASTM D2866'],
-        ];
+      $pacChartRows = [
+        ['Particle Size (mm)', $productSpecs['pac']['particle_size'], 'ASTM D2862'],
+        ['Iodine Number', $productSpecs['pac']['iodine_unit'], 'ASTM D4607'],
+        ['Methylene Blue Value', $productSpecs['pac']['methylene_blue'], 'JIS K1474'],
+        ['Moisture (as packed)', $productSpecs['pac']['moisture'], 'ASTM D2867'],
+        ['Water-Soluble Ash', $productSpecs['pac']['ash_soluble'], 'ASTM D2866'],
+      ];
       ?>
       <!-- Technical Specification Range Chart -->
       <div class="vc-pac-chart-wrap" id="pacRangeChart" style="margin-top: 0;" data-specs="<?php echo htmlspecialchars(json_encode($pacChartRows, JSON_UNESCAPED_UNICODE), ENT_QUOTES, 'UTF-8'); ?>">

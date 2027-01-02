@@ -1,6 +1,6 @@
 /* ==========================================================================
    VELOX CARBON — SITE-WIDE INTERACTIONS
-   Sticky Header, Mobile Drawer, Scroll Reveals, FAQ Accordion, Counters, Swiper
+   Sticky Header, Mobile Drawer, Scroll Reveals, FAQ Accordion, Testimonials, Forms
    ========================================================================== */
 
 document.addEventListener("DOMContentLoaded", function () {

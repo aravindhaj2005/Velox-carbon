@@ -49,13 +49,13 @@ require_once __DIR__ . '/Layout/product-specs.php';
   <section class="bg-section section-pad reveal">
     <div class="container">
       <?php
-        $eacChartRows = [
-          ['Particle Size (mm)', $productSpecs['eac']['particle_size'], 'Calibrated Die'],
-          ['CTC Activity', $productSpecs['eac']['ctc'], 'ASTM D3467'],
-          ['Hardness', $productSpecs['eac']['hardness'], 'ASTM D3802'],
-          ['Apparent Density', $productSpecs['eac']['apparent_density_unit'], 'ASTM D2854'],
-          ['Moisture', $productSpecs['eac']['moisture'], 'ASTM D2867'],
-        ];
+      $eacChartRows = [
+        ['Particle Size (mm)', $productSpecs['eac']['particle_size'], 'Calibrated Die'],
+        ['CTC Activity', $productSpecs['eac']['ctc'], 'ASTM D3467'],
+        ['Hardness', $productSpecs['eac']['hardness'], 'ASTM D3802'],
+        ['Apparent Density', $productSpecs['eac']['apparent_density_unit'], 'ASTM D2854'],
+        ['Moisture', $productSpecs['eac']['moisture'], 'ASTM D2867'],
+      ];
       ?>
       <!-- EAC Technical Specification Profile Chart -->
       <div class="vc-pac-chart-wrap" id="eacRangeChart" style="margin-top: 0;" data-specs="<?php echo htmlspecialchars(json_encode($eacChartRows, JSON_UNESCAPED_UNICODE), ENT_QUOTES, 'UTF-8'); ?>">

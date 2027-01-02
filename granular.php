@@ -49,13 +49,13 @@ require_once __DIR__ . '/Layout/product-specs.php';
   <section class="bg-section section-pad reveal">
     <div class="container">
       <?php
-        $gacChartRows = [
-          ['Particle Size (mm)', $productSpecs['gac']['particle_size'], 'ASTM D2862'],
-          ['Iodine Number', $productSpecs['gac']['iodine_unit'], 'ASTM D4607'],
-          ['Ball-Pan Hardness', $productSpecs['gac']['hardness'], 'ASTM D3802'],
-          ['Apparent Density', $productSpecs['gac']['apparent_density_unit'], 'ASTM D2854'],
-          ['Moisture', $productSpecs['gac']['moisture'], 'ASTM D2867'],
-        ];
+      $gacChartRows = [
+        ['Particle Size (mm)', $productSpecs['gac']['particle_size'], 'ASTM D2862'],
+        ['Iodine Number', $productSpecs['gac']['iodine_unit'], 'ASTM D4607'],
+        ['Ball-Pan Hardness', $productSpecs['gac']['hardness'], 'ASTM D3802'],
+        ['Apparent Density', $productSpecs['gac']['apparent_density_unit'], 'ASTM D2854'],
+        ['Moisture', $productSpecs['gac']['moisture'], 'ASTM D2867'],
+      ];
       ?>
       <!-- GAC Technical Specification Profile Chart -->
       <div class="vc-pac-chart-wrap" id="gacRangeChart" style="margin-top: 0;" data-specs="<?php echo htmlspecialchars(json_encode($gacChartRows, JSON_UNESCAPED_UNICODE), ENT_QUOTES, 'UTF-8'); ?>">
